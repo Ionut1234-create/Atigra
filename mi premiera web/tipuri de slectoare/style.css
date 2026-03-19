@@ -1,0 +1,73 @@
+/* Selector Css */
+/* Selector universal */
+*{ 
+
+    color: blue;
+}
+/* Selector de element sau de tip */
+ p{ margin-bottom: 30px;
+    border:1px solid royalblue;
+    padding:5px;
+
+ }
+
+ /* Selector dee clasa */
+ /*
+ Sintaxe;
+ .numeleclasei{}
+ */
+  .rosu {
+
+    color: red;
+
+  }
+  
+  .mare{
+    font-size: 25px;
+  }
+  .container {
+
+   border: 10px solid black
+  }
+  /* Selector de ID */
+  /*
+  Sintax:
+  #Selectori de ID {}
+  */
+  #unic {
+    background-color: blueviolet;
+  }
+    
+  #unic {
+
+    background-color: dodgerblue;
+  }
+  /* Seleectoare descendeente*/
+
+  .container  p {
+
+color: black;
+font-weight: bold;
+
+  } 
+
+/* Fiul direct */
+/*Aplica stilurile doar la fii directi */
+ .container > p {
+
+font-size: 23px;
+
+ }
+  
+ /* Elemente adiacente */
+ 
+ p + .container {
+    background-color: green;
+ }
+
+
+
+
+
+
+

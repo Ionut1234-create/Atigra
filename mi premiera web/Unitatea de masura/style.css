@@ -1,0 +1,106 @@
+/* Stiluri principale */
+
+html {
+ 
+font-family: monospace;
+font-size: 15px;
+
+}
+
+
+.container {
+
+border: 2px solid black;
+padding: 18px;
+margin-bottom: 30px;
+
+}
+
+
+.box {
+
+    border: 1px solid red;
+    padding: 20px;
+    margin-bottom: 16px;
+    background-color: blue;
+
+}
+
+/* Masuratori fixe ,nu se schimba,de ex px, cm. nm ..etc*/
+
+.box-px {
+
+width: 200px;
+
+}
+
+/* Masuratori relative */
+/* Sunt masuratori care se schimba in raport cu un anumit element de obicei elementul parinte */
+
+/* Procentaje */
+.box-percent {
+
+width: 50%;
+
+}
+
+/* rem */
+/* este relativ la dimensiunea fontului elementului radacina (eticheta html) configurat implicit 
+
+html{
+font-size:16px
+
+1rem ==16px
+2rem ==32px
+1.5rem ==24px
+ */
+ 
+ .box-rem {
+
+width: 15rem;
+
+ }
+
+ /* em */
+ /* Masoara in raport cu dimensiunea fontului elementului parinte
+ De exemplu 
+ 
+ .box-container{
+
+ font-size: 20px ;
+}
+
+1em ==20px
+2em ==
+ 1.2 ==
+ */
+
+ .box-em {
+ 
+    font-size: 25px;
+    width: 3em;
+
+ }
+
+ /* Viewport width */
+ /*  Masoara in raport cu latimea feresstrei
+ De exemplu viewport == 1000px 
+ 10vw ==10% din ecran == 100px
+ */
+
+ .box-vw {
+
+    width: 30vw;
+
+ }
+
+
+ /* viewport height */
+  
+ .box-vh {
+
+    height: 30vh;
+
+ }
+
+

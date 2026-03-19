@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title/>
+
+  <style>   
+  p{
+  padding: 5px;
+  background-color:darkblue
+
+
+  }
+
+  h3{ 
+color:cadetblue;
+background-color: chocolate;
+padding: 5px;
+
+
+
+  }
+
+
+
+
+  </style>
+-->
+  <link rel="stylesheet" href="style.class"/>
+
+</head>
+
+<body>
+    
+    <!-- Comanda -->
+    <!-- Etichete de text -->
+    <!-- antete 
+     h1, h2, h3, h4 ,h5, h6
+     Sunt folosite pentru a crea titluri si subtitluri.
+-->
+    <h1 id="post-title">Primul web</h1>
+    <!-- Alicarea sstilurilor cu linii-->
+ <h2 id="post-subtitle" style=background-color:chocolate>
+
+
+
+
+    <h2 id="post-subtitle">Daca iti poti imagina si sa visezi, iti poti prea grogramul</h2>
+    <h3>Acesta este h3</h3>
+    <!-- Paragrafe (p) -->
+     <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. În cazul în care oricine este liber să fie si să urmeze, dar corupt acuza toate oficiile care fug liber, ori cel mai convenabil linguşirea noastră deschide lui nu? plăceri
+
+     </p class=descriptions> 
+
+     <!-- Da importanta continutului de tip text -->
+     <p>
+    Este un paragraf <strong> este un text important</strong>
+     </p>
+
+     <p>
+        Este un paragraf<em> Textul italic este important</em> Deasemenea</p>
+
+     <!-- Link -->
+
+      <a href="https://www.atigra.com" target="_blank">Linkul catre webul Atigra</a>
+
+    <!-- Imagini -->
+    <!-- Imagini externe -->
+     <img src="https://images.pexels.com/photos/337909/pexels-photo-337909.jpeg" alt="Este o masina ferari rosie" width="525px"
+     -->
+     <!--Imagini locale-->
+     <img src="img/pexels-jonathanborba-14902677.jpg" alt="bani " width="250px"
+     >
+     <!-- Organizat -->
+     <!-- Neorganizat -->
+      <h3> Lista dezordonata</h3>
+      <u>
+        <li>vandam</li>
+        <li>python</li>
+        <li>calu balan</li>
+        <Li>rizea</Li>
+        <Li>sarmale</Li>
+      </u>
+      <!--ORrdonate-->
+<h3> Lista ordonata </h3>
+<ol> 
+    <li>marian</li>
+    <li>mici</li>
+    <li>real madrid</li>
+    <li>bere</li>
+    <li>cal</li>
+
+</ol>
+    <!-- Atribut global -->
+     <!--
+    Atribut id
+     Sintaxa:<open_label id= "id-unic" 
+    Definitie: genereaza un id unic al elementului html care directioneaza catre el
+     
+    Atribut de clasa 
+    Sintaxa:<open_label class="name_of_class"
+    Definitie:este un identificator de grup ce poate identifica același nume, poate fi aplicat mai multor elemente sau grupuri de elemente. Ideal pentru aplicarea uniformă a stilurilor sau atribuirea de modificări dintr-un script.
+-->
+    <!-- structurarea continutului -->
+     <!-- containere -->
+      <!-- container de stocare pentru gruparea blocurilor de continut -->
+    <div class="aricol">
+        <div class="figuri">
+    <img scr="mi premiera web/img/pexels-jonathanborba-14902677.jpg" alt="Aici este o imagine" width="150px">
+</div>
+<h3> Titul postari</h3>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquid, quo voluptate! Ad provident facere illum animi soluta! Dignissimos, ipsum corporis voluptate molestias magnam itaque deserunt ex, sequi non veritatis saepe.
+
+</p>
+</div>
+<!-- 
+span -  se foloseste pentru detalii, grupeaza continutul in linie in cadrul altor elemente, Este folosit pentru a aplica stiluri fragmentelor de text sau componentelor mici fara a perturba fluxul documentului
+-->
+<p> Este un <span class="text descriptiv">textul descriptiv</span> in cadrul unui paragraf
+    </p>
+<!-- HTML semnificatie -->
+ <header>  
+    <figure id="logo">
+        <img src="Logo"/>
+
+    </figure>
+    <nav>
+<ul>
+    <li>Casa</li>
+    <li>Blog</li>
+    <li>Despre noi</li>
+
+</ul>
+    </nav>
+ </header>
+
+ <main>
+    <selection id="Erou">
+    <figure id="In spatele eroului">
+        <img scr="Background hero"/>
+        </figure>
+
+        <div class="Textul eroului">
+            <h1>Titlu paginii</h1>
+            <h2> Subtitlul paginii</h2>
+            <button>Trimite</button>
+            
+        </div>
+        </selection>
+        <section id="bloc">
+            <article>
+                <figure>
+                    <img src="mi premiera web/img/pexels-jonathanborba-14902677.jpg" alt="Imaginea articolului">
+                    </figure>
+                    <h3>Titlul postarii</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam beatae tempore exercitationem. Pariatur quae animi at, accusantium odit aliquam maxime! Libero unde nam doloribus quibusdam vel odit incidunt optio accusantium?
+
+                    </p>
+            </article>
+        </section>
+        </main>
+        <footer id="Stanga">
+            <h4>Subscribe</h4>
+            <div>
+                <div id="Dreapta">
+                <ul>
+                    <li>Gith hub</li>
+                    <li>Instagram</li>
+
+                    </ul>
+            </div>
+        </footer>
+
+        <!-- Formular -->
+         <h3>Formular</h3>
+         <form action="script.js" method="post">
+            <label for="nume">Nume:</label>
+            <input type="text"
+             id="uame"
+              name="nume"
+              placeholder="scrie-ti numele" />
+            <label for="egmail"> Email:</label>
+            <input type="email" 
+            id="email" 
+            nume="email" placeholder="scrie ti emailul">
+
+
+             <label for="parola">Parola</label>
+             <input type="parola"
+              id="parola"
+               nume="parola"
+               placeholder="scrie ti parola"/>
+             <button type="submit">trimite</button>
+             <button type="reset"> Sterge</button>
+             
+
+         </form>
+
+
+ 
+</body>
+</html>

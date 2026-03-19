@@ -1,0 +1,35 @@
+/* Comentarii in CSS */
+/*Aplicarea stylurilor */
+
+/*Sintaxe
+Selector {
+ 
+/* Proprietarul: valor;
+proprietarul :valor;
+}
+
+/*Cele mai bune practici la aplicarea stilurilor: INcepem de la primul element HTMl in jos si de la stanga la dreapta.
+
+*/
+
+h1{
+background-color: black;
+color: blue;
+text-align: center;
+padding: 5px;
+
+
+}
+ 
+h3{  
+
+background-color: blueviolet;
+color: brown;
+
+}
+
+ p { font-style: italic;
+    color:darkgreen;
+
+ }
+ 

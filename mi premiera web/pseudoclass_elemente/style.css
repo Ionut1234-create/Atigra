@@ -1,0 +1,105 @@
+/* Mai intai configuram stilurile de baza si generale */
+
+* {
+background-color: black;
+color: green;
+
+}
+
+html {
+
+font-family: monospace;
+
+}
+
+div { 
+
+width: 100%;
+background-color: blue;
+padding: 15px;
+
+}
+
+input {
+
+margin: 15px;
+padding: 15px;
+border: solid orange;
+border-radius: 5px;
+
+}
+ a { 
+
+width: 150px;
+background-color: greenyellow;
+padding: 15px;
+text-decoration: none;
+color: black;
+font-size: 20px;
+font-weight: bold;
+
+ }
+
+ /* Pseudo-Classs */
+ /* Cand se intampla ceva,modificam stilurile,tot in functie de pozitia lor in document */
+ /* Sintaxa: selector: pseudo-class */
+
+ a:hover {
+
+    background-color: aqua;
+    color: goldenrod;
+    box-shadow: 2px 2px blue;
+ }
+ 
+ input:focus {
+
+background-color: brown;
+color:blueviolets
+
+ }
+
+ div p:nth-child(3) {
+
+font-size: 20px;
+font-style: italic;
+
+ }
+
+ div p:nth-child(1):hover {
+
+color: red;
+font-size: 20px;
+font-weight: bold;
+
+ }
+ /* Pseudo-Elements */
+ /* Aplicam stiluri sau adaugam continut elementului indicat */
+
+ p::first-letter {
+
+    color: red ;
+    font-size: 30px ;
+ }
+p::before{
+
+    content:'🙏👁‍🗨';
+}
+p:after {
+
+    content:'🔞' ;
+}
+ ::placeholder {
+
+    color:greenyellow;
+    background-color: red;
+    padding: 5px;
+    border-radius: 5px;
+ }
+
+ /* Putem combina Pseudo-Class si Pseudo_Elemente */
+ p:nth-child(3)::selection {
+
+    color: darkblue;
+    background-color: goldenrod;
+ }
+  

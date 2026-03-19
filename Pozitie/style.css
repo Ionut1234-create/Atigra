@@ -1,0 +1,146 @@
+/* Stilurile principale comune */
+.container,
+.container-tata,
+.container-scroll,
+.container-zindex {
+
+border: 2px solid black;
+margin: 20px 0px;
+padding: 10px; 
+
+}
+
+.cutie,
+.fiu-absolut,
+.buton-fixed,
+.element-lipicios,
+.cutie-relativa {
+
+border: 3px solid red;
+padding: 10px;
+
+
+}  
+
+/* Pozitie statica */
+/* Pozitia defecte elementelor ordonate natural in html */
+
+/* Pozitie:relativa */
+/* Similar la static dar putem folosi proprietatile sus,dreapta,jos,stanga . Spatiul creat nu poate fi folosit de niciun alt element
+ */
+   
+
+ .cutie-relativa {
+
+
+    background-color: lightblue;
+    position:relative ;
+    top: 20px;
+    left: 40px;
+    
+ }  
+
+ /* Pozitie absoluta */
+ /* Se pozitioneaza in raport cu descendentul sau distinct de static. Spatiul liber poate fii ocupat de un alt element apropiat.Daca nu are descendent distinct de static, va folosi elementul body pentru a se pozitiona  */
+
+
+ .cutie-absoluta{
+
+background-color: goldenrod;
+
+ }
+
+
+/* pozitie absoluta */
+/* Este poziționat în raport cu strămoșul său nestatic. Spațiul liber poate fi ocupat de un alt element din apropiere. Dacă nu are un strămoș nestatic, va folosi elementul body pentru a se poziționa. */
+
+
+.container-tata {
+
+height: 100px;
+position: relative;
+
+}
+ 
+.fiu-absolut{
+
+position: absolute;
+bottom: 10px;
+right: 10px;
+background-color: green;
+
+}
+
+/*  Pozitie fixa */
+/*Elementul rămâne fixat în poziția indicată în fluxul HTML, chiar dacă derulăm pagina. Puteți folosi în continuare proprietățile top, right, bottom și lef  */
+
+
+.boton-fixed{
+
+   position: fixed;
+   bottom: 30px;
+   right: 30px;
+   z-index:100;
+}
+
+/* Pozitie stiky */
+/* Menține poziția statică indicată în fluxul HTML și când ajunge la poziția indicată de proprietățile top, right, bottom sau left, devine fixed */
+
+
+.container-scroll{
+
+   height: 150px;
+   overflow: auto;
+}
+
+.element-lipicios{
+
+   background-color: gold;
+   position: sticky;
+   top: 0px;
+}
+
+/*  Proprietate z-index */
+/* Indica stratul unde vrem sa pozitionam elementul */
+
+.container-zindex{
+
+position: relative;
+height: 150px;
+
+}
+.strat {
+   position: absolute;
+   width: 80px;
+   height: 80px;
+} 
+
+.strat-1 {
+
+   background-color: blue;
+   color: aqua;
+   top: 20px;
+   left: 20px;
+   z-index: 10;
+}
+
+.strat-2 {
+
+   background-color: green;
+   color: greenyellow;
+   top: 40px;
+   left: 40px;
+   z-index: 5;
+}
+
+.strat-3 {
+
+   background-color: red;
+   color: blueviolet;
+   top: 60px;
+   left: 60px;
+
+}
+
+
+

@@ -1,0 +1,49 @@
+* {
+
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+
+    background-color: green;
+    border: 5px solid black;
+    padding: 10px;
+    min-height: 100px;
+    display: flex;
+}
+
+.item{
+
+    width: 100px;
+    background-color: aqua;
+    color: red;
+    padding: 20px;
+    margin: 5px;
+    text-align: center;
+}
+
+/* Flex cirection column */
+.column{
+
+flex-direction: column;
+}
+
+/* Centru */
+.centre{
+    justify-content: center;
+}
+
+/* Centrat pe axa verticala */
+/* Alinierea elementelor */
+
+.small {
+height: 100px;
+}
+
+.align{
+    align-items: center;
+}
+}
+
